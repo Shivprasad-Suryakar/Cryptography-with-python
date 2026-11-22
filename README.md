@@ -15,25 +15,23 @@ Docker Registry:       docker pull prasad1212/cryptographywithpython:latest
 - **ब्रूट-फोर्स अनॅलिसिस:** पासवर्डची ताकद आणि अटॅक वेळेचे विश्लेषण.
 - **Drag & Drop:** सोप्या फाईल हाताळणीसाठी ड्रॅग आणि ड्रॉप सुविधा.
 
-## 🛠️ तंत्रज्ञान (Technology Stack)
+## 🛠️ (Technology Stack)
 - **Backend:** Python (Flask Framework)
 - **Security:** `cryptography`, `PyCryptodome`, `hashlib`
 - **Frontend:** HTML5, CSS3 (Glassmorphism), JavaScript
 
-## 📦 इन्स्टॉलेशन
-१. रिपॉझिटरी क्लोन करा:
-   `git clone https://github.com/Shivprasad-Suryakar/Cryptography-with-python.git`
+## 📦 Installation Step:
+१. Clone the repository.
+`git clone https://github.com/Shivprasad-Suryakar/Cryptography-with-python.git`
 
-२. आवश्यक लायब्ररीज इन्स्टॉल करा:
-   `pip install flask cryptography pycryptodome`
+2. Install the dependencies.
+`pip install flask cryptography pycryptodome`
 
-३. ॲप रन करा:
+३. Run the main file 
    `python main.py`
 
-## 🛡️ सुरक्षा सूचना
-ही सिस्टिम शैक्षणिक उद्देशाने (Educational Purpose) तयार केली आहे. संवेदनशील डेटासाठी नेहमी इंडस्ट्री-स्टँडर्ड एन्क्रिप्शन लायब्ररीजचा वापर करा.
 
-## 👤 लेखक
+## 👤 Writer
 Shivprasad Suryakar
 
 1. Project Overview

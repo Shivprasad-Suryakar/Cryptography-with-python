@@ -1,9 +1,3 @@
-1| I deployed this project using Amazon ECR (Elastic Container Registry) and ECS (Elastic Container Service).
-
-LinkedIn post: https://lnkd.in/p/dF54GG6
-
-Docker Registry: `docker pull prasad1212/cryptographywithpython:latest`
-
 # 🔐 Cryptography-With-Python
 
 A modern security and cryptography dashboard that supports more than 15 encryption and decryption algorithms.
@@ -15,7 +9,6 @@ A modern security and cryptography dashboard that supports more than 15 encrypti
   <img src="https://img.shields.io/badge/License-MIT-green" alt="License">
 </p>
 
-## 🖼️ Screenshots
 
 <p align="center">
   <img src="Screenshot%202026-12-01%20161205.png" alt="Cryptography application screenshot 1" width="85%">
@@ -106,3 +99,4 @@ docker run -d --name imagename -p 5000:5000 prasad1212/cryptographywithpython
 docker ps
 docker images
 ```
+LinkedIn post: https://lnkd.in/p/dF54GG6

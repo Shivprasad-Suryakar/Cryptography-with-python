@@ -62,27 +62,12 @@ A modern security and cryptography dashboard that supports more than 15 encrypti
 Shivprasad Suryakar
 
 ### 1. Project Overview
-This project is a web-based cryptographic security console built with Python and Flask. It allows users to perform encryption and decryption operations using 15 different algorithms and track activities.
 
-### 2. File Organization
+Cryptography-With-Python is a web-based security application developed with Python and Flask. It provides a centralized, user-friendly interface for performing encryption and decryption operations across more than 15 cryptographic algorithms. The application is designed to make established security techniques accessible through a structured dashboard while offering supporting capabilities such as audit logging, password-strength assessment, and brute-force attack-time estimation.
 
-**Frontend (Views):**
+The system combines a Flask-based backend with a responsive, dark-themed frontend. It uses the `cryptography` and `PyCryptodome` libraries for industry-standard cryptographic operations, `hashlib` for hashing functions, and Python standard modules for validation, secure value generation, timing calculations, and file handling.
 
-- `dashboard_view.py`: The main landing page containing cards for the available features.
-- `encryption_page.py` / `decrypt_page.py`: Input forms with drag-and-drop support.
-- `result_view.py`: Displays results with copy-to-clipboard functionality.
-- `audit_view.py`: Displays system logs in a table format.
-- `theme_styles.py`: Contains the global CSS for a unified dark, cyber-style appearance.
-
-**Backend (Engine):**
-
-- `main.py`: The Flask server that handles URL routing.
-- `crypto_engine.py`: Contains the implementation of more than 15 encryption algorithms.
-- `decrypt_engine.py`: Handles decryption logic for all supported algorithms.
-- `logger.py`: Manages the `audit_history.log` file.
-- `validator.py`: Ensures key strength and input integrity.
-
-### 3. Technologies Used
+### 2. Technologies Used
 
 - **Flask:** Web framework used for the server.
 - **Cryptography and PyCryptodome:** Core libraries for AES, DES, Blowfish, Fernet, and other algorithms.

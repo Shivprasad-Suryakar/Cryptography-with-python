@@ -1,86 +1,76 @@
-I Deploy this Project through ECR (Elastic Container Registry) and (ECS Elastic Container Service) 
+I deployed this project using Amazon ECR (Elastic Container Registry) and ECS (Elastic Container Service).
 
+LinkedIn post: https://lnkd.in/p/dF54GG6q
 
-Linked In Link : https://lnkd.in/p/dF54GG6q
+Docker Registry: `docker pull prasad1212/cryptographywithpython:latest`
 
-Docker Registry:       docker pull prasad1212/cryptographywithpython:latest 
 # 🔐 Cryptography-with-Python
 
-एक प्रगत सुरक्षा आणि क्रिप्टोग्राफी डॅशबोर्ड, जो १५ पेक्षा जास्त एन्क्रिप्शन आणि डिक्रिप्शन अल्गोरिदमना सपोर्ट करतो.
+A modern security and cryptography dashboard that supports more than 15 encryption and decryption algorithms.
 
-## 🚀 फीचर्स
-- **१५+ अल्गोरिदम:** AES-256, Fernet, DES, Triple DES, Blowfish, Base64, Caesar Shift, इ.
-- **मॉडर्न UI:** डार्क-थीम आणि ग्लासमोर्फिझम आधारित प्रोफेशनल डॅशबोर्ड.
-- **ऑडिट लॉगिंग:** सिस्टिममध्ये होणाऱ्या प्रत्येक एन्क्रिप्शन आणि डिक्रिप्शन क्रियेचे रिअल-टाइम ट्रॅकिंग.
-- **ब्रूट-फोर्स अनॅलिसिस:** पासवर्डची ताकद आणि अटॅक वेळेचे विश्लेषण.
-- **Drag & Drop:** सोप्या फाईल हाताळणीसाठी ड्रॅग आणि ड्रॉप सुविधा.
+## 🚀 Features
+- **15+ Algorithms:** AES-256, Fernet, DES, Triple DES, Blowfish, Base64, Caesar Cipher, and more.
+- **Modern UI:** A professional dark-themed dashboard based on glassmorphism design principles.
+- **Audit Logging:** Records encryption and decryption activities performed in the system.
+- **Brute-Force Analysis:** Analyzes password strength and estimated attack time.
+- **Drag and Drop:** Provides simple drag-and-drop file handling.
 
-## 🛠️ (Technology Stack)
+## 🛠️ Technology Stack
 - **Backend:** Python (Flask Framework)
 - **Security:** `cryptography`, `PyCryptodome`, `hashlib`
 - **Frontend:** HTML5, CSS3 (Glassmorphism), JavaScript
 
-## 📦 Installation Step:
-१. Clone the repository.
-`git clone https://github.com/Shivprasad-Suryakar/Cryptography-with-python.git`
+## 📦 Installation Steps
 
-2. Install the dependencies.
-`pip install flask cryptography pycryptodome`
+1. Clone the repository:
 
-३. Run the main file 
+   `git clone https://github.com/Shivprasad-Suryakar/Cryptography-with-python.git`
+
+2. Install the dependencies:
+
+   `pip install flask cryptography pycryptodome`
+
+3. Run the application:
+
    `python main.py`
 
-
-## 👤 Writer
+## 👤 Author
 Shivprasad Suryakar
 
-1. Project Overview
-Your project is a Web-Based Cryptographic Security Console built with Python and Flask. It allows users to perform various encryption and decryption operations using 15 different algorithms, track activities via logs, and analyze password security.
+### 1. Project Overview
+This project is a web-based cryptographic security console built with Python and Flask. It allows users to perform encryption and decryption operations using 15 different algorithms and track activity through audit logs.
 
-2. File Organization
-Here is the structure of your project to keep your workflow organized:
+### 2. File Organization
 
 **Frontend (Views):**
 
-dashboard_view.py: The main landing page with cards.
-
-encryption_page.py / decrypt_view.py: Input forms with drag-and-drop support.
-
-result_view.py: Displays the output with copy-to-clipboard functionality.
-
-audit_view.py: Displays system logs in a table format.
-
-theme_styles.py: Contains the global CSS for a unified dark, "cyber" look.
-
+- `dashboard_view.py`: The main landing page containing cards for the available features.
+- `encryption_page.py` / `decrypt_view.py`: Input forms with drag-and-drop support.
+- `result_view.py`: Displays results with copy-to-clipboard functionality.
+- `audit_view.py`: Displays system logs in a table format.
+- `theme_styles.py`: Contains the global CSS for a unified dark, cyber-style appearance.
 
 **Backend (Engine):**
 
-main.py: The Flask server that handles URL routing.
+- `main.py`: The Flask server that handles URL routing.
+- `crypto_engine.py`: Contains the implementation of more than 15 encryption algorithms.
+- `decrypt_engine.py`: Handles decryption logic for all supported algorithms.
+- `logger.py`: Manages the `audit_history.log` file.
+- `validator.py`: Ensures key strength and input integrity.
 
-crypto_engine.py: Contains the logic for 15+ encryption algorithms.
+### 3. Technologies Used
 
-decrypt_engine.py: Handles decryption logic for all algorithms.
+- **Flask:** Web framework used for the server.
+- **Cryptography and PyCryptodome:** Core libraries for AES, DES, Blowfish, Fernet, and other algorithms.
+- **Hashlib:** Used for hashing algorithms such as MD5 and SHA-256.
+- **Standard Python Modules:** `secrets` for random salts, `math` for brute-force timing calculations, and `os` for file handling.
 
-logger.py: Manages the audit_history.log file.
+## 🐳 Docker Usage
 
-validator.py: Ensures key strength and input integrity.
+```bash
+docker pull prasad1212/cryptographywithpython
 
+docker run -d --name imagename -p 5000:5000 prasad1212/cryptographywithpython
 
-**3. Technologies Used**
-
-Flask: Web framework for the server.
-
-Cryptography & PyCryptodome: Core libraries for AES, DES, Blowfish, Fernet, etc.
-
-Hashlib: For Hashing algorithms (MD5, SHA-256, etc.).
-
-Standard Python Modules: secrets (for random salts), math (for brute-force timing), and os (for file handling).
-
-
-With Docker : 
-
-         docker pull prasad1212/cryptographywithpython
-        
-        docker run -d --name imagename -p 5000:5000  prasad1212/cryptographywithpython
-        docker ps 
-        docker images 
+docker ps
+docker images

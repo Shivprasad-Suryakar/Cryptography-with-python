@@ -1,4 +1,4 @@
-[4mI deployed this project using Amazon ECR (Elastic Container Registry) and ECS (Elastic Container Service).[0m
+1| I deployed this project using Amazon ECR (Elastic Container Registry) and ECS (Elastic Container Service).
 
 LinkedIn post: https://lnkd.in/p/dF54GG6
 
@@ -9,14 +9,28 @@ Docker Registry: `docker pull prasad1212/cryptographywithpython:latest`
 A modern security and cryptography dashboard that supports more than 15 encryption and decryption algorithms.
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0EA5E9&height=220&section=header&text=Cryptography%20With%20Python&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Encryption%20%E2%80%A2%20Decryption%20%E2%80%A2%20Security%20Analysis&descAlignY=58&descAlign=50" alt="Cryptography With Python banner" width="100%">
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/Python-98.2%25-3776AB?logo=python&logoColor=white" alt="Python 98.2 percent">
   <img src="https://img.shields.io/badge/Docker-1.8%25-2496ED?logo=docker&logoColor=white" alt="Docker 1.8 percent">
   <img src="https://img.shields.io/badge/Flask-Web%20App-000000?logo=flask&logoColor=white" alt="Flask">
   <img src="https://img.shields.io/badge/License-MIT-green" alt="License">
+</p>
+
+## 🖼️ Screenshots
+
+<p align="center">
+  <img src="Screenshot%202026-12-01%20161205.png" alt="Cryptography application screenshot 1" width="85%">
+</p>
+
+<p align="center">
+  <img src="Screenshot%202026-12-01%20161417.png" alt="Cryptography application screenshot 2" width="85%">
+</p>
+
+<p align="center">
+  <img src="Screenshot%202026-12-01%20161431.png" alt="Cryptography application screenshot 3" width="85%">
+</p>
+
+<p align="center">
+  <img src="Screenshot%202026-12-01%20161525.png" alt="Cryptography application screenshot 4" width="85%">
 </p>
 
 ## 🧩 Features
@@ -55,7 +69,7 @@ A modern security and cryptography dashboard that supports more than 15 encrypti
 Shivprasad Suryakar
 
 ### 1. Project Overview
-This project is a web-based cryptographic security console built with Python and Flask. It allows users to perform encryption and decryption operations using 15 different algorithms and track activity through audit logs.
+This project is a web-based cryptographic security console built with Python and Flask. It allows users to perform encryption and decryption operations using 15 different algorithms and track activities.
 
 ### 2. File Organization
 

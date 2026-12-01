@@ -9,6 +9,11 @@ A modern security and cryptography dashboard that supports more than 15 encrypti
   <img src="https://img.shields.io/badge/License-MIT-green" alt="License">
 </p>
 
+### 1. Project Overview
+
+Cryptography-With-Python is a web-based security application developed with Python and Flask. It provides a centralized, user-friendly interface for performing encryption and decryption operations across more than 15 cryptographic algorithms. The application is designed to make established security techniques accessible through a structured dashboard while offering supporting capabilities such as audit logging, password-strength assessment, and brute-force attack-time estimation.
+
+The system combines a Flask-based backend with a responsive, dark-themed frontend. It uses the `cryptography` and `PyCryptodome` libraries for industry-standard cryptographic operations, `hashlib` for hashing functions, and Python standard modules for validation, secure value generation, timing calculations, and file handling.
 
 <p align="center">
   <img src="Screenshot%202026-12-01%20161205.png" alt="Cryptography application screenshot 1" width="85%">
@@ -60,12 +65,6 @@ A modern security and cryptography dashboard that supports more than 15 encrypti
 
 ## 👤 Author
 Shivprasad Suryakar
-
-### 1. Project Overview
-
-Cryptography-With-Python is a web-based security application developed with Python and Flask. It provides a centralized, user-friendly interface for performing encryption and decryption operations across more than 15 cryptographic algorithms. The application is designed to make established security techniques accessible through a structured dashboard while offering supporting capabilities such as audit logging, password-strength assessment, and brute-force attack-time estimation.
-
-The system combines a Flask-based backend with a responsive, dark-themed frontend. It uses the `cryptography` and `PyCryptodome` libraries for industry-standard cryptographic operations, `hashlib` for hashing functions, and Python standard modules for validation, secure value generation, timing calculations, and file handling.
 
 ### 2. Technologies Used
 
